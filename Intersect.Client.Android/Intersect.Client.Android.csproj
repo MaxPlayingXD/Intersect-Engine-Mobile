@@ -15,6 +15,9 @@
     <RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- The engine baseline is .NET 8; suppress SDK 11's EOL gate for this
+         compatibility bootstrap while keeping the target framework unchanged. -->
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
