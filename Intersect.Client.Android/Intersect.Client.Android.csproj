@@ -9,13 +9,13 @@
     <ApplicationId>com.maxplayingxd.intersect.mobile</ApplicationId>
     <ApplicationVersion>1</ApplicationVersion>
     <ApplicationDisplayVersion>0.1.0-dev</ApplicationDisplayVersion>
-    <SupportedOSPlatformVersion>23.0</SupportedOSPlatformVersion>
+    <!-- Align the declared minimum with the API level resolved by the current Android workload. -->
+    <SupportedOSPlatformVersion>21.0</SupportedOSPlatformVersion>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <AndroidUseLatestPlatformSdk>false</AndroidUseLatestPlatformSdk>
     <RuntimeIdentifiers>android-arm64</RuntimeIdentifiers>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <!-- Temporary compatibility check: .NET 8 Android workload is EOL on the current SDK. -->
     <CheckEolWorkloads>false</CheckEolWorkloads>
   </PropertyGroup>
 
